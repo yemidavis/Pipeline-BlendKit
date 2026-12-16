@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "studio_pipeline"
+version = "0.1.0"
+name = "Studio Pipeline Toolkit"
+tagline = "CAD prep, studio staging, batch delivery, and 3D print export"
+maintainer = "Studio Pipeline Team"
+type = "add-on"
+
+# Blender 4.2+ Extensions Platform
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = [
+  "Import-Export",
+  "Lighting",
+  "Mesh",
+  "Pipeline",
+  "Render",
+]
+
+[permissions]
+files = "Read/write presets, render outputs, and exported STL/3MF files"
