@@ -152,7 +152,7 @@ class SP_OT_print_batch_export(bpy.types.Operator):
                     _, part_tris = write_mesh_to_stl(
                         export_mesh,
                         stl_dir / f"{stem}.stl",
-                        header_text=f"Studio Pipeline - {obj.name} (mm)",
+                        header_text=f"Pipeline BlendKit - {obj.name} (mm)",
                     )
                 if export_3mf:
                     _, part_tris = write_mesh_to_3mf(

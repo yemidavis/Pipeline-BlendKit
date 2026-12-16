@@ -74,7 +74,7 @@ def write_mesh_to_3mf(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<model unit="{safe_unit}" xml:lang="en-US" '
         'xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02">\n'
-        '  <metadata name="Application">Studio Pipeline Toolkit (Blender)</metadata>\n'
+        '  <metadata name="Application">Pipeline BlendKit (Blender)</metadata>\n'
         f'  <metadata name="Title">{safe_text_name}</metadata>\n'
         '  <resources>\n'
         f'    <object id="1" type="model" name="{safe_attr_name}">\n'

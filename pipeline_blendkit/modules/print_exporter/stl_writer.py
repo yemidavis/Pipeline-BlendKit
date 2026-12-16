@@ -20,7 +20,7 @@ _STL_RECORD_DTYPE = np.dtype([
 def write_mesh_to_stl(
     mesh: bpy.types.Mesh,
     filepath: Path,
-    header_text: str = "Studio Pipeline Toolkit - Binary STL (mm)",
+    header_text: str = "Pipeline BlendKit - Binary STL (mm)",
 ) -> tuple[Path, int]:
     """Write a Blender Mesh to a standard binary STL file.
 

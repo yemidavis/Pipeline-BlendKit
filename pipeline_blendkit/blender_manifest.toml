@@ -1,10 +1,10 @@
 schema_version = "1.0.0"
 
-id = "studio_pipeline"
+id = "pipeline_blendkit"
 version = "0.1.0"
-name = "Studio Pipeline Toolkit"
+name = "Pipeline BlendKit"
 tagline = "CAD prep, studio staging, batch delivery, and 3D print export"
-maintainer = "Studio Pipeline Team"
+maintainer = "Pipeline BlendKit"
 type = "add-on"
 
 # Blender 4.2+ Extensions Platform

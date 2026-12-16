@@ -1,4 +1,4 @@
-"""Studio Pipeline Toolkit — Modular Blender 4.2+ Extension.
+"""Pipeline BlendKit — Modular Blender 4.2+ Extension.
 
 Modules:
     1. cad_prep        — CAD & Mesh Import Cleanup
@@ -15,7 +15,7 @@ from bpy.props import BoolProperty
 from . import modules
 
 
-class StudioPipelinePreferences(bpy.types.AddonPreferences):
+class PipelineBlendKitPreferences(bpy.types.AddonPreferences):
     bl_idname = __package__
 
     show_cad_prep: BoolProperty(
@@ -51,10 +51,10 @@ class StudioPipelinePreferences(bpy.types.AddonPreferences):
 
 
 def register() -> None:
-    bpy.utils.register_class(StudioPipelinePreferences)
+    bpy.utils.register_class(PipelineBlendKitPreferences)
     modules.register()
 
 
 def unregister() -> None:
     modules.unregister()
-    bpy.utils.unregister_class(StudioPipelinePreferences)
+    bpy.utils.unregister_class(PipelineBlendKitPreferences)

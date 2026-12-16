@@ -1,4 +1,4 @@
-"""Ordered registration of all Studio Pipeline feature modules."""
+"""Ordered registration of all Pipeline BlendKit feature modules."""
 
 from __future__ import annotations
 

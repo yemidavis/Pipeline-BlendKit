@@ -14,9 +14,9 @@ def extension_root_package(package_name: str | None = None) -> str:
     """Return the Blender extension/add-on root package name.
 
     Handles both installed Blender 4.2+ extensions (`bl_ext.<repo>.<id>`)
-    and direct local imports (`studio_pipeline`).
+    and direct local imports (`pipeline_blendkit`).
     """
-    pkg = package_name or __package__ or "studio_pipeline"
+    pkg = package_name or __package__ or "pipeline_blendkit"
     parts = pkg.split(".")
     if parts[0] == "bl_ext" and len(parts) >= 3:
         return ".".join(parts[:3])

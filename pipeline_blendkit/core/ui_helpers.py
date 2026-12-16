@@ -6,18 +6,18 @@ import bpy
 
 from .paths import extension_root_package
 
-PANEL_CATEGORY = "Studio Pipeline"
+PANEL_CATEGORY = "Pipeline BlendKit"
 
 
 def get_preferences(context: bpy.types.Context):
-    """Return the StudioPipelinePreferences instance if registered."""
+    """Return the PipelineBlendKitPreferences instance if registered."""
     root_pkg = extension_root_package(__package__)
     addon = context.preferences.addons.get(root_pkg)
     return addon.preferences if addon else None
 
 
 class StudioPanelMixin:
-    """Base mixin shared by all Studio Pipeline 3D Viewport N-panels."""
+    """Base mixin shared by all Pipeline BlendKit 3D Viewport N-panels."""
 
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"

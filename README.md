@@ -5,7 +5,7 @@
 
 **Pipeline BlendKit** is a modular Blender 4.2+ extension built to take the repetitive, tedious stuff out of product visualisation, CAD/hardware prep, and 3D printing workflows.
 
-Instead of juggling half a dozen loose scripts (or clicking through the same 20 menus on every project), it bundles four focused tools into a single **Studio Pipeline** tab in the 3D Viewport N-panel.
+Instead of juggling half a dozen loose scripts (or clicking through the same 20 menus on every project), it bundles four focused tools into a single **Pipeline BlendKit** tab in the 3D Viewport N-panel.
 
 ---
 
@@ -60,21 +60,21 @@ Fast, non-destructive batch exporting for 3D printing:
 # macOS example (adjust the Blender path for Windows/Linux)
 /Applications/Blender.app/Contents/MacOS/Blender \
   --command extension build \
-  --source-dir studio_pipeline \
+  --source-dir pipeline_blendkit \
   --output-dir .
 ```
 
 3. Open Blender and go to **Edit → Preferences → Get Extensions**.
 4. Click the **▾** dropdown in the top-right corner and select **Install from Disk…**.
-5. Pick the generated `studio_pipeline-0.1.0.zip` file.
-6. Press `N` in the 3D Viewport and open the **Studio Pipeline** tab—you're good to go!
+5. Pick the generated `pipeline_blendkit-0.1.0.zip` file.
+6. Press `N` in the 3D Viewport and open the **Pipeline BlendKit** tab—you're good to go!
 
 ---
 
 ## Repo Layout
 
 ```text
-studio_pipeline/              # Installable Blender 4.2+ Extension
+pipeline_blendkit/            # Installable Blender 4.2+ Extension
 ├── blender_manifest.toml     # Extension manifest
 ├── __init__.py               # Root registration & add-on preferences
 ├── core/                     # Shared depsgraph, bmesh, path, preset & UI helpers

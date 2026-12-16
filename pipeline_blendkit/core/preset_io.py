@@ -25,7 +25,7 @@ def get_preset_dir(category: str) -> Path:
             base = None
 
     if base is None:
-        base = Path(bpy.utils.user_resource("CONFIG")) / "studio_pipeline"
+        base = Path(bpy.utils.user_resource("CONFIG")) / "pipeline_blendkit"
 
     preset_dir = base / "presets" / category
     preset_dir.mkdir(parents=True, exist_ok=True)
